@@ -1,7 +1,7 @@
 [
     {
-        "id": "3656355",
-        "title": "Episode 50",
+        "id": "3684729",
+        "title": "Episode 20",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -12,8 +12,20 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3815309",
-        "title": "Episode 25",
+        "id": "3797433",
+        "title": "Episode 224",
+        "year": "2026",
+        "director": "Various",
+        "genre": "Reality/TV",
+        "imdbRating": "7.5",
+        "category": "TV Show",
+        "image": "https://static.tvmaze.com/uploads/images/medium_landscape/654/1635603.jpg",
+        "budget": "TV Budget",
+        "revenue": "Network Revenue"
+    },
+    {
+        "id": "3802205",
+        "title": "Episode 239",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -24,8 +36,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3822816",
-        "title": "Episode 21",
+        "id": "3802500",
+        "title": "Episode 238",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -36,8 +48,20 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3824777",
-        "title": "\u041c\u0430\u0434\u043e\u043d\u043d\u0430",
+        "id": "3808610",
+        "title": "Ava DuVernay",
+        "year": "2026",
+        "director": "Various",
+        "genre": "Reality/TV",
+        "imdbRating": "7.5",
+        "category": "TV Show",
+        "image": "https://static.tvmaze.com/uploads/images/medium_landscape/654/1635647.jpg",
+        "budget": "TV Budget",
+        "revenue": "Network Revenue"
+    },
+    {
+        "id": "3815311",
+        "title": "Episode 27",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -48,8 +72,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3824891",
-        "title": "Episode 12",
+        "id": "3815312",
+        "title": "Episode 28",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -60,8 +84,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3824892",
-        "title": "Episode 13",
+        "id": "3815313",
+        "title": "Episode 29",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -72,8 +96,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3824893",
-        "title": "Episode 14",
+        "id": "3815314",
+        "title": "Episode 30",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -84,32 +108,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3825230",
-        "title": "\u0412\u044b\u043f\u0443\u0441\u043a 4",
-        "year": "2026",
-        "director": "Various",
-        "genre": "Reality/TV",
-        "imdbRating": "7.5",
-        "category": "TV Show",
-        "image": "",
-        "budget": "TV Budget",
-        "revenue": "Network Revenue"
-    },
-    {
-        "id": "3833712",
-        "title": "Episode 15",
-        "year": "2026",
-        "director": "Various",
-        "genre": "Reality/TV",
-        "imdbRating": "7.5",
-        "category": "TV Show",
-        "image": "",
-        "budget": "TV Budget",
-        "revenue": "Network Revenue"
-    },
-    {
-        "id": "3833948",
-        "title": "Episode 9",
+        "id": "3822818",
+        "title": "Episode 23",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
