@@ -1,19 +1,7 @@
 [
     {
-        "id": "3842019",
-        "title": "Tuo tytt\u00f6ni kotiin",
-        "year": "2026",
-        "director": "Various",
-        "genre": "Reality/TV",
-        "imdbRating": "7.5",
-        "category": "TV Show",
-        "image": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1644761.jpg",
-        "budget": "TV Budget",
-        "revenue": "Network Revenue"
-    },
-    {
-        "id": "3856294",
-        "title": "Episode 20",
+        "id": "3840438",
+        "title": "Royalty",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -24,8 +12,20 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3856295",
-        "title": "Episode 21",
+        "id": "3849099",
+        "title": "\u0427\u0438\u0442\u0430\u0442\u0435\u043b\u0438 \u0438 \u043f\u0438\u0441\u0430\u0442\u0435\u043b\u0438 #3 | \u0418\u0441\u043b\u0430\u043c \u0425\u0430\u043d\u0438\u043f\u0430\u0435\u0432",
+        "year": "2026",
+        "director": "Various",
+        "genre": "Reality/TV",
+        "imdbRating": "7.5",
+        "category": "TV Show",
+        "image": "https://static.tvmaze.com/uploads/images/medium_landscape/658/1647297.jpg",
+        "budget": "TV Budget",
+        "revenue": "Network Revenue"
+    },
+    {
+        "id": "3856323",
+        "title": "Episode 15",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -36,8 +36,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3856296",
-        "title": "Episode 22",
+        "id": "3859103",
+        "title": "Episode 25",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -48,8 +48,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3856298",
-        "title": "Episode 23",
+        "id": "3859901",
+        "title": "Episode 253",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -60,8 +60,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3856299",
-        "title": "Episode 24",
+        "id": "3861331",
+        "title": "Episode 91",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -72,8 +72,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3856322",
-        "title": "Episode 14",
+        "id": "3861332",
+        "title": "Episode 92",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -84,8 +84,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3861320",
-        "title": "Episode 81",
+        "id": "3861333",
+        "title": "Episode 93",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -96,8 +96,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3861321",
-        "title": "Episode 82",
+        "id": "3861334",
+        "title": "Episode 94",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -108,8 +108,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3861322",
-        "title": "Episode 83",
+        "id": "3861335",
+        "title": "Episode 95",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
