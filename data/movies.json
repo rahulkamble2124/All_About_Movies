@@ -1,7 +1,7 @@
 [
     {
-        "id": "3792114",
-        "title": "Episode 29",
+        "id": "3772191",
+        "title": "Episode 26",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -12,8 +12,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3794026",
-        "title": "Houston Rockets at Los Angeles Lakers",
+        "id": "3792115",
+        "title": "Episode 30",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -24,19 +24,7 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3859908",
-        "title": "Episode 260",
-        "year": "2026",
-        "director": "Various",
-        "genre": "Reality/TV",
-        "imdbRating": "7.5",
-        "category": "TV Show",
-        "image": "",
-        "budget": "TV Budget",
-        "revenue": "Network Revenue"
-    },
-    {
-        "id": "3866698",
+        "id": "3820765",
         "title": "Episode 19",
         "year": "2026",
         "director": "Various",
@@ -48,8 +36,20 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3867361",
-        "title": "Episode 15",
+        "id": "3842024",
+        "title": "Valheita",
+        "year": "2026",
+        "director": "Various",
+        "genre": "Reality/TV",
+        "imdbRating": "7.5",
+        "category": "TV Show",
+        "image": "https://static.tvmaze.com/uploads/images/medium_landscape/657/1644764.jpg",
+        "budget": "TV Budget",
+        "revenue": "Network Revenue"
+    },
+    {
+        "id": "3859108",
+        "title": "Episode 30",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -60,8 +60,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3869063",
-        "title": "Episode 256",
+        "id": "3859909",
+        "title": "Episode 261",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -72,7 +72,7 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3869412",
+        "id": "3866699",
         "title": "Episode 20",
         "year": "2026",
         "director": "Various",
@@ -84,8 +84,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3869413",
-        "title": "Episode 21",
+        "id": "3869497",
+        "title": "Episode 10",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -96,8 +96,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3869414",
-        "title": "Episode 22",
+        "id": "3869498",
+        "title": "Episode 11",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
@@ -108,8 +108,8 @@
         "revenue": "Network Revenue"
     },
     {
-        "id": "3869415",
-        "title": "Episode 23",
+        "id": "3869499",
+        "title": "Episode 12",
         "year": "2026",
         "director": "Various",
         "genre": "Reality/TV",
